@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Tab Grouper</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Smart Tab Grouper</h1>
+      <p>Organize your workspace instantly</p>
+    </header>
+    <main>
+      <div class="action-card">
+        <div class="icon-orb">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+        </div>
+        <button id="groupButton" class="group-btn">Group Tabs Now</button>
+        <p class="status-text" id="statusMessage">Clean up your tab bar with one click.</p>
+
+        <div class="divider"></div>
+
+        <div class="assignment-section">
+          <label for="categorySelect">Assign this site to category:</label>
+          <select id="categorySelect" class="styled-select">
+            <option value="AI">AI</option>
+            <option value="Work">Work</option>
+            <option value="Study">Study</option>
+            <option value="Social">Social</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Others">Others</option>
+          </select>
+          <button id="saveSiteButton" class="secondary-btn">Save This Site</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>Smart & Automated</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
